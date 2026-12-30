@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/logo.png" alt="Tariani Hub Logo" width="96" />
+<img src="https://tarianihub.me/logo.png" alt="Tariani Hub Logo" width="96" />
 
 # Tariani Hub
 
@@ -17,9 +17,7 @@ Host repositories, review cross-fork pull requests, scan secrets on public *and*
 </p>
 
 <p>
-  <a href="https://github.com/Aryan772005/Tariani-hub/actions/workflows/ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/Aryan772005/Tariani-hub/ci.yml?branch=main&style=flat-square&label=CI&color=facc15&labelColor=0f1218" alt="CI Status" />
-  </a>
+  <img src="https://img.shields.io/badge/Security-Hardened-facc15?style=flat-square&labelColor=0f1218" alt="Security Hardened" />
   <img src="https://img.shields.io/badge/Node.js-20%2B-339933?style=flat-square&logo=node.js&logoColor=white&labelColor=0f1218" alt="Node.js 20+" />
   <img src="https://img.shields.io/badge/Express-4.21-facc15?style=flat-square&logo=express&logoColor=white&labelColor=0f1218" alt="Express 4.21" />
   <img src="https://img.shields.io/badge/PostgreSQL-Neon-4169E1?style=flat-square&logo=postgresql&logoColor=white&labelColor=0f1218" alt="PostgreSQL" />
@@ -38,21 +36,21 @@ Real screenshots captured directly from **[tarianihub.me](https://tarianihub.me)
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="public/screenshots/01-forge.png" alt="Forge code browser with live production URL banner" />
+      <img src="https://tarianihub.me/screenshots/01-forge.png" alt="Forge code browser with live production URL banner" />
       <p align="center"><sub><strong>Forges &amp; GitHub Sync</strong> &mdash; Browse files, commits, branches, contributors, and surfaced live deployment links.</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="public/screenshots/03-shield.png" alt="Tariani Shield security scan graded A+ 100/100" />
+      <img src="https://tarianihub.me/screenshots/03-shield.png" alt="Tariani Shield security scan graded A+ 100/100" />
       <p align="center"><sub><strong>Tariani Shield</strong> &mdash; Free secret &amp; security scanning on both <em>public and private</em> Forges with masked snippets.</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="public/screenshots/02-anvil.png" alt="The Anvil community live app showcase" />
+      <img src="https://tarianihub.me/screenshots/02-anvil.png" alt="The Anvil community live app showcase" />
       <p align="center"><sub><strong>The Anvil</strong> &mdash; Launchpad feed where deployed Forges ship with <em>Try Live</em> buttons, filters, and upvotes.</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="public/screenshots/04-docs.png" alt="Searchable 9-page documentation center" />
+      <img src="https://tarianihub.me/screenshots/04-docs.png" alt="Searchable 9-page documentation center" />
       <p align="center"><sub><strong>Documentation Center</strong> &mdash; Built-in 9-page searchable docs covering Git, Shield, Pipelines, Deploy, and Security.</sub></p>
     </td>
   </tr>
@@ -221,7 +219,7 @@ All external integrations are **optional** &mdash; the app runs locally out of t
 
 ## Testing &amp; CI
 
-Every push and pull request runs automated verification via [`.github/workflows/ci.yml`](.github/workflows/ci.yml) on Node.js 20:
+Every push and pull request runs automated verification via `.github/workflows/ci.yml` on Node.js 20:
 
 ```bash
 # 18 syntax, security-invariant, branding, and modular unit checks
