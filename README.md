@@ -31,6 +31,7 @@ Host repositories, review cross-fork pull requests, scan secrets on public *and*
 ---
 
 ## Product Tour
+<P>Live Code EDitor FOr Free</P>
 <img width="1917" height="901" alt="image" src="https://github.com/user-attachments/assets/9ec7ae8c-14e8-4866-bad2-13e4e8fca9ca" />
 
 
