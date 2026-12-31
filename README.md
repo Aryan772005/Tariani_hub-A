@@ -17,7 +17,6 @@ Host repositories, review cross-fork pull requests, scan secrets on public *and*
 </p>
 
 <p>
-  <img width="1917" height="901" alt="image" src="https://github.com/user-attachments/assets/e62f9618-54ee-4ebf-af03-3f9fdcbfd684" />
 
   <img src="https://img.shields.io/badge/Security-Hardened-facc15?style=flat-square&labelColor=0f1218" alt="Security Hardened" />
   <img src="https://img.shields.io/badge/Node.js-20%2B-339933?style=flat-square&logo=node.js&logoColor=white&labelColor=0f1218" alt="Node.js 20+" />
@@ -32,6 +31,8 @@ Host repositories, review cross-fork pull requests, scan secrets on public *and*
 ---
 
 ## Product Tour
+<img width="1917" height="901" alt="image" src="https://github.com/user-attachments/assets/9ec7ae8c-14e8-4866-bad2-13e4e8fca9ca" />
+
 
 Real screenshots captured directly from **[tarianihub.me](https://tarianihub.me)**:
 
